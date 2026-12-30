@@ -1,0 +1,130 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f3f6fb;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+a { color: #1d4ed8; text-decoration: none; }
+h1 { margin: 12px 0 8px; font-size: 1.7rem; }
+h3 { margin: 14px 0 6px; }
+.muted { color: #6b7280; }
+.center-text { text-align: center; }
+.answer { white-space: pre-wrap; }
+
+/* Layout */
+.container { max-width: 1000px; margin: 0 auto; padding: 16px 16px 40px; }
+
+.navbar {
+  background: #1e3a8a;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 20px;
+}
+.navbar a { color: #fff; }
+.brand { font-size: 1.4rem; font-weight: bold; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+
+/* Cards and grid */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  margin: 14px 0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  display: block;
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.grid .card { margin: 0; }
+
+.dashboard-card, .scheme-card { color: #1f2937; text-align: left; transition: transform 0.15s; }
+.dashboard-card:hover, .scheme-card:hover { transform: translateY(-3px); }
+.dashboard-card .icon { font-size: 2rem; }
+.dashboard-card h3 { margin: 6px 0; }
+.dashboard-card p { margin: 0; color: #6b7280; }
+.logout-card { border: none; cursor: pointer; font-family: inherit; font-size: 1rem; width: 100%; }
+
+/* Forms */
+label { display: block; margin: 12px 0 4px; font-weight: bold; }
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+textarea { resize: vertical; }
+
+.btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.btn:hover { background: #1d4ed8; }
+.btn:disabled { background: #94a3b8; cursor: not-allowed; }
+.btn-secondary { background: #64748b; }
+.btn-small { margin-top: 0; padding: 6px 12px; font-size: 0.9rem; }
+.btn-light { background: #fff; color: #1e3a8a; }
+.btn-light:hover { background: #e0e7ff; }
+
+.filter-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.filter-row input { flex: 2; min-width: 180px; }
+.filter-row select { flex: 1; min-width: 150px; }
+.filter-row .btn { margin-top: 0; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.chip {
+  background: #e0e7ff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.chip:hover { background: #c7d2fe; }
+
+/* Messages */
+.alert { padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+.alert-error { background: #fee2e2; color: #991b1b; }
+.alert-success { background: #dcfce7; color: #166534; }
+.alert-info { background: #e0f2fe; color: #075985; }
+
+/* Badges */
+.badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; font-weight: bold; }
+.badge-blue { background: #dbeafe; color: #1e40af; }
+.status-submitted { background: #e0e7ff; color: #3730a3; }
+.status-in-progress { background: #fef3c7; color: #92400e; }
+.status-resolved { background: #dcfce7; color: #166534; }
+.status-rejected { background: #fee2e2; color: #991b1b; }
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+th { background: #f1f5f9; }
+
+/* Login / Register */
+.auth-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.auth-card { width: 100%; max-width: 400px; }
+.auth-card h1 { text-align: center; margin-top: 0; }
+.auth-card .muted { text-align: center; margin-top: 0; }
+.auth-card .btn { width: 100%; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 1.4rem; }
+  .navbar { padding: 10px 12px; }
+}

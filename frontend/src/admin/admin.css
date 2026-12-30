@@ -1,0 +1,65 @@
+/* NEW FILE: frontend/src/admin/admin.css  (all classes start with "admin-" so nothing clashes with your existing CSS) */
+.admin-app { min-height: 100vh; background: #f4f6f8; font-family: Arial, sans-serif; color: #222; }
+.admin-header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem;
+  padding: 0.8rem 1.5rem; background: #1a5f3f; color: #fff; }
+.admin-brand { font-weight: bold; font-size: 1.2rem; }
+.admin-nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; flex: 1; }
+.admin-nav a { color: #d9efe4; text-decoration: none; padding: 0.3rem 0.6rem; border-radius: 4px; }
+.admin-nav a.active, .admin-nav a:hover { background: #fff; color: #1a5f3f; }
+.admin-link-btn { background: none; border: 1px solid #d9efe4; color: #fff; padding: 0.3rem 0.8rem;
+  border-radius: 4px; cursor: pointer; }
+.admin-user { font-size: 0.85rem; opacity: 0.85; }
+.admin-main { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+
+.admin-center { min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 1rem; background: #f4f6f8; font-family: Arial, sans-serif; padding: 1rem; }
+.admin-login-box { width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 0.5rem; }
+.admin-small { font-size: 0.9rem; text-align: center; margin: 0.5rem 0 0; }
+
+.admin-card { background: #fff; border-radius: 8px; padding: 1.2rem; margin-bottom: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); }
+.admin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem; }
+.admin-stat { text-align: center; border-top: 4px solid #1a5f3f; margin-bottom: 0; }
+.admin-stat.submitted { border-top-color: #2b6cb0; }
+.admin-stat.in-progress { border-top-color: #dd8a00; }
+.admin-stat.resolved { border-top-color: #2f855a; }
+.admin-stat-number { font-size: 2.2rem; font-weight: bold; }
+.admin-link-card { text-decoration: none; color: inherit; margin-bottom: 0; }
+.admin-link-card:hover { box-shadow: 0 3px 10px rgba(0, 0, 0, 0.18); }
+
+.admin-btn { display: inline-block; background: #1a5f3f; color: #fff; border: none; border-radius: 4px;
+  padding: 0.6rem 1.1rem; cursor: pointer; font-size: 0.95rem; text-decoration: none; }
+.admin-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.admin-btn.small { padding: 0.3rem 0.7rem; font-size: 0.85rem; }
+.admin-btn.secondary { background: #6b7280; }
+.admin-btn.danger { background: #c0392b; }
+
+.admin-alert { padding: 0.7rem 1rem; border-radius: 4px; margin-bottom: 1rem; }
+.admin-alert.error { background: #fdecea; color: #a12a1f; border: 1px solid #f5c2bd; }
+.admin-alert.success { background: #e6f4ea; color: #1e6b3a; border: 1px solid #b7e0c3; }
+
+.admin-form label { display: block; margin: 0.8rem 0 0.25rem; font-weight: bold; font-size: 0.9rem; }
+.admin-form input, .admin-form textarea, .admin-login-box input, .admin-toolbar select {
+  width: 100%; padding: 0.55rem; border: 1px solid #c4c9cf; border-radius: 4px; font-size: 0.95rem;
+  font-family: inherit; box-sizing: border-box; }
+.admin-login-box label { font-weight: bold; font-size: 0.9rem; }
+.admin-toolbar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.8rem 0; }
+.admin-toolbar select { width: auto; min-width: 160px; }
+
+.admin-table-wrap { overflow-x: auto; background: #fff; border-radius: 8px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); }
+.admin-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.admin-table th, .admin-table td { padding: 0.7rem 0.8rem; text-align: left; border-bottom: 1px solid #e5e7eb; }
+.admin-table th { background: #eef2ef; white-space: nowrap; }
+.admin-actions { white-space: nowrap; display: flex; gap: 0.4rem; }
+
+.admin-badge { display: inline-block; padding: 0.15rem 0.6rem; border-radius: 12px; font-size: 0.8rem; font-weight: bold; }
+.admin-badge.submitted { background: #e3effb; color: #2b6cb0; }
+.admin-badge.in-progress { background: #fff1d6; color: #a86400; }
+.admin-badge.resolved { background: #dff3e6; color: #2f855a; }
+.admin-badge.rejected { background: #fde2e0; color: #c0392b; }
+.admin-pre { white-space: pre-wrap; background: #f7f8fa; padding: 0.7rem; border-radius: 4px; }
+
+@media (max-width: 600px) {
+  .admin-header { padding: 0.7rem 1rem; }
+  .admin-main { padding: 1rem 0.7rem 2rem; }
+}
